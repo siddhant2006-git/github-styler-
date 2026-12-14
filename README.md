@@ -17,9 +17,9 @@
 
 ## 🚀 About Me
 
-- 💻 Aspiring Full Stack Developer
+- 💻  Full Stack Developer
 - 🔨 Building real-world applications
-- 🌱 Learning frontend and backend engineering
+- 🌱  frontend and backend engineering
 - 🧠 Interested in APIs, authentication and databases
 - 🎯 Focused on becoming an industry-ready engineer
 
